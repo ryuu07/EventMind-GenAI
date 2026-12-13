@@ -1,5 +1,3 @@
-# EventMind-GenAI
-
 # Vision AI Demo Application
 
 An advanced AI-powered public safety platform leveraging Google's Vertex AI and generative AI technologies for intelligent real-time event monitoring and incident analysis.
